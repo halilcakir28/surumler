@@ -1,0 +1,8 @@
+# Herkese açık depo: yanlışlıkla gizli ya da gereksiz dosya girmesin
+.DS_Store
+.env
+*.env
+*.p8
+*.p12
+*.pem
+*.key
